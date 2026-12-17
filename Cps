@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Hive CPS Arrastavel",
+    "description": "Painel de CPS para BedWars",
+    "uuid": "98765432-1111-4222-8333-444444444441",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "98765432-1111-4222-8333-444444444442",
+      "version": [1, 0, 0]
+    }
+  ]
+}
